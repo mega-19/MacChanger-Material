@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مُغيّر MAC</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_saved">المحفوظة</string>
+    <string name="nav_scan">المسح</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="home_title">تغيير عنوان MAC</string>
+    <string name="home_subtitle">غيّر عنوان MAC الخاص بشبكة Wi‑Fi (يتطلب Root)</string>
+    <string name="current_mac">عنوان MAC الحالي</string>
+    <string name="real_mac">العنوان الأصلي</string>
+    <string name="interface_label">واجهة الشبكة</string>
+    <string name="root_ok">صلاحية الـ Root مفعّلة</string>
+    <string name="root_missing">صلاحية الـ Root غير ممنوحة</string>
+    <string name="request_root">اطلب صلاحية الـ Root</string>
+    <string name="root_hint">لو ظهر طلب من Magisk اضغط منح. لو تم الرفض قبل كده، افتح Magisk ← مستخدمون فائقون وسمح لتطبيق MacChanger.</string>
+    <string name="mac_address_label">عنوان MAC</string>
+    <string name="vendor_title">الشركة المصنّعة (OUI)</string>
+    <string name="vendor_any">أي شركة / عشوائي</string>
+    <string name="vendor_search">ابحث باسم الشركة أو البادئة</string>
+    <string name="random">عشوائي</string>
+    <string name="apply">تطبيق</string>
+    <string name="restore">استعادة الأصلي</string>
+    <string name="save">حفظ</string>
+    <string name="copy">نسخ</string>
+    <string name="copy_current">نسخ الحالي</string>
+    <string name="busy_applying">جارٍ التطبيق…</string>
+    <string name="note_title">مهم</string>
+    <string name="note_body">قد يعيد أندرويد كتابة عنوان MAC عند إعادة اتصال Wi‑Fi. فعّل هذا التطبيق كوحدة في LSPosed (نطاق إطار النظام) وأعد التشغيل مرة واحدة لتثبيت العنوان، ثم اضغط تطبيق أدناه.</string>
+
+    <string name="saved_title">عناوين MAC المحفوظة</string>
+    <string name="saved_empty">لا توجد عناوين محفوظة بعد. احفظ واحداً من تبويب الرئيسية.</string>
+    <string name="add_mac">حفظ عنوان MAC</string>
+    <string name="label_hint">الاسم (اختياري)</string>
+    <string name="mac_hint">XX:XX:XX:XX:XX:XX</string>
+    <string name="add">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="use">استخدام</string>
+    <string name="saved_at">تاريخ الحفظ</string>
+
+    <string name="scan_title">شبكات Wi‑Fi</string>
+    <string name="scan_start">مسح الشبكات</string>
+    <string name="scanning">جارٍ المسح…</string>
+    <string name="scan_empty">لم يتم العثور على شبكات.</string>
+    <string name="scan_permission">يلزم إذن الموقع لمسح شبكات Wi‑Fi على أنظمة أندرويد الحديثة.</string>
+    <string name="scan_permission_denied">تم رفض الإذن</string>
+    <string name="grant">منح الإذن</string>
+    <string name="scan_done">اكتمل المسح</string>
+    <string name="signal">الإشارة</string>
+    <string name="vendor">الشركة المصنّعة</string>
+    <string name="security">الأمان</string>
+    <string name="frequency">التردد</string>
+    <string name="use_as_mac">استخدام كـ MAC</string>
+    <string name="unknown">غير معروف</string>
+    <string name="refresh">تحديث</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="language">اللغة</string>
+    <string name="system">النظام</string>
+    <string name="arabic">العربية</string>
+    <string name="english">English</string>
+    <string name="appearance">المظهر</string>
+    <string name="theme">السمة</string>
+    <string name="light">فاتح</string>
+    <string name="dark">داكن</string>
+    <string name="dynamic_color">ألوان Material You</string>
+    <string name="network_interface">واجهة الشبكة</string>
+    <string name="interface_hint">مثال: wlan0</string>
+    <string name="detect">كشف</string>
+    <string name="auto_boot">تطبيق العنوان المحفوظ عند الإقلاع</string>
+    <string name="boot_mac">العنوان المطبّق عند الإقلاع</string>
+    <string name="use_current">استخدام الحالي</string>
+
+    <string name="xposed_title">تثبيت الماك (LSPosed)</string>
+    <string name="xposed_description">يمنع أندرويد من الكتابة فوق عنوان MAC الذي يضبطه مُغيّر MAC</string>
+    <string name="xposed_instructions">في LSPosed: الوحدات ← مُغيّر MAC ← فعّل، اختر «إطار النظام»، ثم أعد التشغيل مرة واحدة. بعدها يظل العنوان المطبّق هنا فعّالاً. الإضافة القديمة (MACsposed) كانت محتاجة كمان تفعيل بلاطتها في شريط الإشعارات؛ أما الوحدة المدمجة هنا فلا تحتاج أي بلاطة — تكون فعّالة بمجرد تفعيل الوحدة في LSPosed.</string>
+    <string name="open_lsposed">فتح LSPosed</string>
+    <string name="lsposed_not_installed">لم يتم العثور على مدير LSPosed</string>
+
+    <string name="about">حول التطبيق</string>
+    <string name="about_title">حول MacChanger</string>
+    <string name="about_body">إعادة بناء حديثة بتصميم Material 3 للتطبيق MacChanger 3.8. يتم تغيير عنوان MAC عبر أوامر الـ Root (su). تبقى العناوين المحفوظة والإعدادات على جهازك. استخدم الأداة فقط على الشبكات التي تملك صلاحية الوصول إليها.</string>
+    <string name="version">الإصدار</string>
+    <string name="compat_title">التوافق والمتطلبات</string>
+    <string name="compat_body">الأنظمة: التطبيق من أندرويد 7.0 إلى 14، وقفل الماك عبر LSPosed من 8.1 إلى 14 (استخدم Vector على 15 فأعلى).\nيلزم Root و kernel يقبل تغيير عنوان MAC.\nيشتغل كمان على رومات AOSP وGSI، وغالباً أسهل من OneUI بتاع سامسونج.\nما يحتاج أي بلاطة في شريط الإشعارات؛ فعّل الوحدة في LSPosed مع نطاق إطار النظام بس، ثم أعد التشغيل مرة واحدة.\nاتختبر على Samsung A21s / أندرويد 12.</string>
+    <string name="original_not_set">غير معروف — حدّده من الإعدادات</string>
+
+    <string name="message_mac_changed">تم تغيير عنوان MAC</string>
+    <string name="message_failed">فشل تغيير عنوان MAC</string>
+    <string name="message_restored">تمت استعادة العنوان الأصلي</string>
+    <string name="message_root_missing">يلزم صلاحية الـ Root</string>
+    <string name="message_root_granted">تم منح صلاحية الـ Root</string>
+    <string name="message_root_denied">تم رفض طلب الـ Root أو انتهت المهلة</string>
+    <string name="message_invalid_mac">أدخل عنوان MAC صحيحاً (AA:BB:CC:DD:EE:FF)</string>
+    <string name="message_saved">تم حفظ العنوان</string>
+    <string name="message_deleted">تم حذف العنوان</string>
+    <string name="message_scan_failed">فشل المسح</string>
+    <string name="message_location_required">امنح إذن الموقع أولاً</string>
+    <string name="message_saved_as_default">تم الحفظ كعنوان الإقلاع</string>
+    <string name="message_interface_not_found">لم يتم العثور على الواجهة</string>
+    <string name="message_mac_copied">تم نسخ العنوان</string>
+    <string name="message_detected">تم كشف الواجهة</string>
+</resources>

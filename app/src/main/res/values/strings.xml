@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MacChanger</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="home_title">MAC Changer</string>
+    <string name="home_subtitle">Change your Wi-Fi MAC address (requires root)</string>
+    <string name="current_mac">Current MAC</string>
+    <string name="real_mac">Original MAC</string>
+    <string name="interface_label">Interface</string>
+    <string name="root_ok">Root access active</string>
+    <string name="root_missing">Root access not granted</string>
+    <string name="request_root">Request root access</string>
+    <string name="root_hint">If Magisk asks, tap Grant. If it was denied before, open Magisk → Superuser and allow MacChanger.</string>
+    <string name="mac_address_label">MAC address</string>
+    <string name="vendor_title">Manufacturer (OUI)</string>
+    <string name="vendor_any">Any manufacturer / random</string>
+    <string name="vendor_search">Search company or prefix</string>
+    <string name="random">Random</string>
+    <string name="apply">Apply</string>
+    <string name="restore">Restore original</string>
+    <string name="save">Save</string>
+    <string name="copy">Copy</string>
+    <string name="copy_current">Copy current</string>
+    <string name="busy_applying">Applying…</string>
+    <string name="note_title">Important</string>
+    <string name="note_body">Android can overwrite the MAC when Wi-Fi reconnects. Enable this app as a module in LSPosed (System Framework scope) and reboot once to lock the address. Then use Apply below.</string>
+
+    <string name="saved_title">Saved MACs</string>
+    <string name="saved_empty">No saved MACs yet. Save one from the Home tab.</string>
+    <string name="add_mac">Save MAC</string>
+    <string name="label_hint">Name (optional)</string>
+    <string name="mac_hint">XX:XX:XX:XX:XX:XX</string>
+    <string name="add">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="use">Use</string>
+    <string name="saved_at">Saved</string>
+
+    <string name="scan_title">Wi-Fi networks</string>
+    <string name="scan_start">Scan networks</string>
+    <string name="scanning">Scanning…</string>
+    <string name="scan_empty">No networks found.</string>
+    <string name="scan_permission">Location permission is required to scan Wi-Fi on modern Android.</string>
+    <string name="scan_permission_denied">Permission denied</string>
+    <string name="grant">Grant</string>
+    <string name="scan_done">Scan complete</string>
+    <string name="signal">Signal</string>
+    <string name="vendor">Vendor</string>
+    <string name="security">Security</string>
+    <string name="frequency">Frequency</string>
+    <string name="use_as_mac">Use as MAC</string>
+    <string name="unknown">Unknown</string>
+    <string name="refresh">Refresh</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="language">Language</string>
+    <string name="system">System</string>
+    <string name="arabic">العربية</string>
+    <string name="english">English</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme">Theme</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="dynamic_color">Material You colors</string>
+    <string name="network_interface">Network interface</string>
+    <string name="interface_hint">e.g. wlan0</string>
+    <string name="detect">Detect</string>
+    <string name="auto_boot">Apply saved MAC on boot</string>
+    <string name="boot_mac">MAC to apply on boot</string>
+    <string name="use_current">Use current</string>
+
+    <string name="xposed_title">MAC lock (LSPosed)</string>
+    <string name="xposed_description">Prevents Android from overwriting the MAC set by MacChanger</string>
+    <string name="xposed_instructions">In LSPosed: Modules → MacChanger → enable, select \"System Framework\", then reboot once. After that the MAC applied here stays active. The old MACsposed add-on also needed its Quick Settings tile switched on; this integrated module needs no tile - it is active as soon as the LSPosed module is enabled.</string>
+    <string name="open_lsposed">Open LSPosed</string>
+    <string name="lsposed_not_installed">LSPosed manager not found</string>
+
+    <string name="about">About</string>
+    <string name="about_title">About MacChanger</string>
+    <string name="about_body">A modern Material 3 rebuild of MacChanger 3.8. Root access through su is used to change the Wi-Fi interface MAC address. Saved addresses and preferences stay on your device. Use this tool only on networks you are authorized to access.</string>
+    <string name="version">Version</string>
+    <string name="compat_title">Compatibility and requirements</string>
+    <string name="compat_body">Android: app supports 7.0-14; the LSPosed MAC lock supports 8.1-14 (use Vector on 15+).\nRoot and a kernel that accepts changing the MAC address are required.\nWorks on AOSP and GSI ROMs too, usually simpler than Samsung OneUI.\nNo Quick Settings tile is needed: just enable this module in LSPosed with the System Framework scope, then reboot once.\nVerified on Samsung A21s / Android 12.</string>
+    <string name="original_not_set">Unknown — set it in Settings</string>
+
+    <string name="message_mac_changed">MAC address changed</string>
+    <string name="message_failed">Failed to change MAC address</string>
+    <string name="message_restored">Original MAC restored</string>
+    <string name="message_root_missing">Root access is required</string>
+    <string name="message_root_granted">Root access granted</string>
+    <string name="message_root_denied">Root request denied or timed out</string>
+    <string name="message_invalid_mac">Enter a valid MAC address (AA:BB:CC:DD:EE:FF)</string>
+    <string name="message_saved">MAC saved</string>
+    <string name="message_deleted">MAC deleted</string>
+    <string name="message_scan_failed">Scan failed</string>
+    <string name="message_location_required">Grant location permission first</string>
+    <string name="message_saved_as_default">Saved as boot MAC</string>
+    <string name="message_interface_not_found">Interface not found</string>
+    <string name="message_mac_copied">MAC copied</string>
+    <string name="message_detected">Interface detected</string>
+</resources>
