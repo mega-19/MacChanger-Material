@@ -17,6 +17,15 @@
 - واجهة Material 3 بالكامل مع عربي/إنجليزي ودعم RTL وMaterial You.
 - وحدة LSPosed مدمجة تمنع أندرويد من الكتابة فوق العنوان بعد إعادة اتصال Wi‑Fi.
 
+### لقطات شاشة (العربية)
+| الرئيسية | المحفوظة | المسح |
+|:---:|:---:|:---:|
+| ![الرئيسية](docs/screenshots/01-home-ar.png) | ![المحفوظة](docs/screenshots/02-saved-ar.png) | ![المسح](docs/screenshots/03-scan-ar.png) |
+
+| الإعدادات | حول التطبيق |
+|:---:|:---:|
+| ![الإعدادات](docs/screenshots/04-settings-ar.png) | ![حول](docs/screenshots/05-about-ar.png) |
+
 ### المتطلبات
 - جهاز عليه Root (Magisk / KernelSU). على Magisk الحديث غالباً يكون `su` في `/vendor/bin/su` — التطبيق يجرّب كل المسارات.
 - Zygisk + LSPosed (أو Vector على أندرويد 15+) مع تفعيل الوحدة على نطاق **إطار النظام / System Framework**.
@@ -62,6 +71,15 @@
 - Saved MACs, Wi‑Fi scanning, and apply-on-boot.
 - Full Material 3 UI with English/Arabic, RTL and Material You support.
 - Integrated LSPosed module stops Android from overwriting the MAC after Wi‑Fi reconnects.
+
+### Screenshots (English)
+| Home | Saved | Scan |
+|:---:|:---:|:---:|
+| ![Home](docs/screenshots/01-home-en.png) | ![Saved](docs/screenshots/02-saved-en.png) | ![Scan](docs/screenshots/03-scan-en.png) |
+
+| Settings | About |
+|:---:|:---:|
+| ![Settings](docs/screenshots/04-settings-en.png) | ![About](docs/screenshots/05-about-en.png) |
 
 ### Requirements
 - A rooted device (Magisk / KernelSU). Modern Magisk often uses `/vendor/bin/su`; all known paths are tried.
